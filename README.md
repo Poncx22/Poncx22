@@ -1,6 +1,7 @@
-# 👋 Hola, soy Joseph Ponce  
+ Hola, soy Joseph Ponce y este es mi perfil!  
 
-💻 Desarrollador en proceso continuo.
+💻 Desarrollador de software.
+🎯 Soy una persona autodidacta que intenta de mejorar y aprender cada dia.
 
 ---
 
@@ -16,13 +17,6 @@
   <img src="https://skillicons.dev/icons?i=html,css,js,java,spring,mysql,mongodb,git,github" />
 </p>
 
-## ⚡ Stats de GitHub
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=tokyonight)
-
-## 🧰 Lenguajes más usados
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&theme=tokyonight)
-
----
 
 ## 📫 Contacto
 - 📧 Email: joseph.poncexs@gmail.com  
