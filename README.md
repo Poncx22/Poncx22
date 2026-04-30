@@ -1,13 +1,13 @@
  Hola, soy Joseph Ponce y este es mi perfil!  
 
 💻 Desarrollador de software.
-🎯 Soy una persona autodidacta que intenta de mejorar y aprender cada dia.
+🎯 Soy una persona autodidacta que intenta de mejorar y aprender cada dia, tanto a nivel personal como laboral.
 
 ---
 
 ## 🧠 Sobre mí
-- 🌱 Actualmente trabajando con: Java, Spring Boot, Spring Security.
-- 🛠️ Tecnologías: HTML, CSS, JavaScript, MySQL, MongoDB.
+- 🌱 Actualmente trabajando con estas tecnologias: Java usando frameworks como Spring Boot y Spring Security.
+- 🛠️ Otras Tecnologias: HTML, CSS, JavaScript, MySQL, MongoDB.
 - 🎯 Enfocado en: Desarrollo Backend y Web.
 
 ---
